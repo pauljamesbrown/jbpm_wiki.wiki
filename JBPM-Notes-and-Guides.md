@@ -26,8 +26,8 @@ The BPMS product provides two solutions for handling this:
 * scheduled job running in background at defined intervals
 * manual clean up by taking advantage of the Kie-Server audit API.
 
-
 Useful Links:
 
 * http://mswiderski.blogspot.co.uk/2014/12/keep-your-jbpm-environment-healthy.html
 * https://github.com/kiegroup/jbpm/blob/master/jbpm-services/jbpm-executor/src/main/java/org/jbpm/executor/commands/LogCleanupCommand.java
+* https://access.redhat.com/documentation/en-US/Red_Hat_JBoss_BPM_Suite/6.3/html/Administration_And_Configuration_Guide/configuring_logging3.html
