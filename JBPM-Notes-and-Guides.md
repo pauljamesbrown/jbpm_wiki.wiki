@@ -26,6 +26,25 @@ The BPMS product provides two solutions for handling this:
 * scheduled job running in background at defined intervals
 * manual clean up by taking advantage of the Kie-Server audit API.
 
+### Automatic CleanUp Using the Kie-Server Rest API:
+
+The Kie-server api documentation can be found here: http://localhost:8080/kie-server/docs/index.html
+
+The server/jobs services provide a set of methods for managing the cleanup jobs. This is a brief summary of the operations provided:
+
+* server/jobs - GET
+* server/jobs - POST
+* server/jobs/commands/{cmd} - GET
+* server/jobs/keys/{key} - GET
+* server/jobs/{jobId} - DELETE
+* server/jobs/{jobId} - GET
+* server/jobs/{jobId} - PUT
+
+A list of the various commands can be found here: https://github.com/kiegroup/jbpm/tree/master/jbpm-services/jbpm-executor/src/main/java/org/jbpm/executor/commands
+
+The following examples related to the LogCleanUpCommand.
+
+
 ### Useful Links:
 
 * http://mswiderski.blogspot.co.uk/2014/12/keep-your-jbpm-environment-healthy.html
