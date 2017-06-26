@@ -26,6 +26,10 @@ The BPMS product provides two solutions for handling this:
 * scheduled job running in background at defined intervals
 * manual clean up by taking advantage of the Kie-Server audit API.
 
+### Job Storage
+
+Job information is stored in the following BPM database table: **RequestInfo**
+
 ### Automatic CleanUp Using the Kie-Server Rest API:
 
 The Kie-server api documentation can be found here: http://localhost:8080/kie-server/docs/index.html
@@ -39,8 +43,6 @@ The server/jobs services provide a set of methods for managing the cleanup jobs.
 * server/jobs/{jobId} - DELETE
 * server/jobs/{jobId} - GET
 * server/jobs/{jobId} - PUT
-
-Job information is stored in the following BPM database table: **RequestInfo**
 
 A list of the various commands can be found here: https://github.com/kiegroup/jbpm/tree/master/jbpm-services/jbpm-executor/src/main/java/org/jbpm/executor/commands
 
