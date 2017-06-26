@@ -87,6 +87,8 @@ Result:
 
 The Log Clean Up Job will execute once and will delete all entries relating to the "checklists:newProject:1.0-SNAPSHOT" deployment. 
 
+***
+
 **Example 2: - Create a job that executes once to remove all log entries for a particular process**
 
 POST - http://localhost:8080/kie-server/services/rest/server/jobs
