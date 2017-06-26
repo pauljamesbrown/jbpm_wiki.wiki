@@ -78,14 +78,14 @@ Headers:
 
 Request Body:
 
-`{`
-	`"job-command": "org.jbpm.executor.commands.LogCleanupCommand",`
-	`"scheduled-date" : 1498034435119,`
-	`"request-data": {`
-		`"SingleRun": "true",`
-		`"ForDeployment" : "checklists:newProject:1.0-SNAPSHOT"`
-	`}`
-`}`
+    {
+        "job-command": "org.jbpm.executor.commands.LogCleanupCommand",
+        "scheduled-date" : 1498034435119,
+        "request-data": {
+		"SingleRun": "true",
+		"ForDeployment" : "checklists:newProject:1.0-SNAPSHOT"
+        }
+    }
 
 **Result:**
 
@@ -114,30 +114,30 @@ Headers:
 
 Request Body (JSON):
 
-`{`
-	`"job-command": "org.jbpm.executor.commands.LogCleanupCommand",`
-	`"scheduled-date" : 1498034435119,`
-	`"request-data": {`
-		`"SingleRun": "false",`
-                `"NextRun": "1d",`
-		`"ForDeployment" : "checklists:newProject:1.0-SNAPSHOT"`
-	`}`
-`}`
+   {
+    "job-command": "org.jbpm.executor.commands.LogCleanupCommand",
+        "scheduled-date" : 1498034435119,
+        "request-data": {
+        "SingleRun": "false",
+            "NextRun": "1d",
+            "ForDeployment" : "checklists:newProject:1.0-SNAPSHOT"
+        }
+    }
 
 Request Body (XML):
 
     <job-request-instance>
-    <job-command>org.jbpm.executor.commands.LogCleanupCommand</job-command>
-    <scheduled-date>2017-06-21T20:55:52.930+02:00</scheduled-date>
-    <data>
-        <entry>
-            <key>forDeployment</key>
-            <value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" 
+       <job-command>org.jbpm.executor.commands.LogCleanupCommand</job-command>
+       <scheduled-date>2017-06-21T20:55:52.930+02:00</scheduled-date>
+       <data>
+          <entry>
+              <key>forDeployment</key>
+              <value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" 
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">checklists:newProject:1.0-SNAPSHOT</value>
-        </entry>
-        <entry>
-            <key>singleRun</key>
-            <value xsi:type="xs:boolean" xmlns:xs="http://www.w3.org/2001/XMLSchema" 
+          </entry>
+          <entry>
+              <key>singleRun</key>
+              <value xsi:type="xs:boolean" xmlns:xs="http://www.w3.org/2001/XMLSchema" 
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">true</value>
         </entry>
         <entry>
@@ -150,10 +150,8 @@ Request Body (XML):
             <value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" 
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">test key</value>
         </entry>
-    </data>
+       </data>
     </job-request-instance>
-
-
 
 Result:
 
