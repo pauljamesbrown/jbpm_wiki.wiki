@@ -126,28 +126,29 @@ Request Body (JSON):
 
 Request Body (XML):
 
-`<job-request-instance>`
-    `<job-command>org.jbpm.executor.commands.LogCleanupCommand</job-command>`
-    `<scheduled-date>2017-06-21T20:55:52.930+02:00</scheduled-date>`
-    `<data>`
-        `<entry>`
-            `<key>forDeployment</key>`
-            `<value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">checklists:newProject:1.0-SNAPSHOT</value>`
-        `</entry>`
-        `<entry>`
-            `<key>singleRun</key>`
-            `<value xsi:type="xs:boolean" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">true</value>`
-        `</entry>`
-        `<entry>`
-            `<key>customValue</key>`
-            `<value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">just a simple value</value>`
-        `</entry>`
-        `<entry>`
-            `<key>businessKey</key>`
-            `<value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">test key</value>`
-        `</entry>`
-    `</data>`
-`</job-request-instance>`
+<job-request-instance>
+    <job-command>org.jbpm.executor.commands.LogCleanupCommand</job-command>
+    <scheduled-date>2017-06-21T20:55:52.930+02:00</scheduled-date>
+    <data>
+        <entry>
+            <key>forDeployment</key>
+            <value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">checklists:newProject:1.0-SNAPSHOT</value>
+        </entry>
+        <entry>
+            <key>singleRun</key>
+            <value xsi:type="xs:boolean" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">true</value>
+        </entry>
+        <entry>
+            <key>customValue</key>
+            <value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">just a simple value</value>
+        </entry>
+        <entry>
+            <key>businessKey</key>
+            <value xsi:type="xs:string" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">test key</value>
+        </entry>
+    </data>
+</job-request-instance>
+
 
 
 Result:
