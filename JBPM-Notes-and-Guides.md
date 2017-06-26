@@ -46,6 +46,20 @@ Detailed explanation of the BPM executor can be found here: https://docs.jboss.o
 
 The following examples related to the LogCleanUpCommand.
 
+The LogCleanUpCommand support the following list of config parameters:
+
+ * 	<li>SkipProcessLog - indicates if clean up of process logs should be omitted (true|false)</li>
+ * 	<li>SkipTaskLog - indicates if clean up of task logs should be omitted (true|false)</li>
+ * 	<li>SkipExecutorLog - indicates if clean up of executor logs should be omitted (true|false)</li>
+ * 	<li>DateFormat - date format for further date related params - if not given yyyy-MM-dd is used (pattern of SimpleDateFormat class)</li>
+ * 	<li>EmfName - name of entity manager factory to be used for queries (valid persistence unit name)</li>
+ * 	<li>SingleRun - indicates if execution should be single run only (true|false)</li>
+ * 	<li>NextRun - provides next execution time (valid time expression e.g. 1d, 5h, etc)</li>
+ * 	<li>OlderThan - indicates what logs should be deleted - older than given date</li>
+ * 	<li>OlderThanPeriod - indicated what logs should be deleted older than given time expression (valid time expression e.g. 1d, 5h, etc)</li>
+ * 	<li>ForProcess - indicates logs to be deleted only for given process definition</li>
+ * 	<li>ForDeployment - indicates logs to be deleted that are from given deployment id</li>
+
 ***
 
 **Example 1: - Create a job that executes once to remove all log entries for a particular process**
@@ -53,6 +67,7 @@ The following examples related to the LogCleanUpCommand.
 POST - http://localhost:8080/kie-server/services/rest/server/jobs
 
 Headers:
+
 `Accept : application/json`
 `Content-Type : application/json`
 `Authorisation : Basic <YOUR ENCODED PASSWORD>`
