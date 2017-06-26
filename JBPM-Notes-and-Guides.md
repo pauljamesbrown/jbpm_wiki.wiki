@@ -83,10 +83,19 @@ Request Body:
 	`}`
 `}`
 
-Result:
+**Result:**
 
 The Log Clean Up Job will execute once and will delete all entries relating to the "checklists:newProject:1.0-SNAPSHOT" deployment. 
 
+**Terminal Output:**
+
+INFO  [org.jbpm.executor.commands.LogCleanupCommand] (Thread-1452 (HornetQ-client-global-threads-673346592)) ProcessInstanceLogRemoved 14
+INFO  [org.jbpm.executor.commands.LogCleanupCommand] (Thread-1452 (HornetQ-client-global-threads-673346592)) NodeInstanceLogRemoved 98
+INFO  [org.jbpm.executor.commands.LogCleanupCommand] (Thread-1452 (HornetQ-client-global-threads-673346592)) VariableInstanceLogRemoved 21
+INFO  [org.jbpm.executor.commands.LogCleanupCommand] (Thread-1452 (HornetQ-client-global-threads-673346592)) TaskAuditLogRemoved 0
+INFO  [org.jbpm.executor.commands.LogCleanupCommand] (Thread-1452 (HornetQ-client-global-threads-673346592)) TaskEventLogRemoved 0
+INFO  [org.jbpm.executor.commands.LogCleanupCommand] (Thread-1452 (HornetQ-client-global-threads-673346592)) ErrorInfoLogsRemoved 0
+INFO  [org.jbpm.executor.commands.LogCleanupCommand] (Thread-1452 (HornetQ-client-global-threads-673346592)) RequestInfoLogsRemoved 1
 ***
 
 **Example 2: - Create a job that executes once to remove all log entries for a particular process**
