@@ -42,6 +42,8 @@ The server/jobs services provide a set of methods for managing the cleanup jobs.
 
 A list of the various commands can be found here: https://github.com/kiegroup/jbpm/tree/master/jbpm-services/jbpm-executor/src/main/java/org/jbpm/executor/commands
 
+Detailed explanation of the BPM executor can be found here: https://docs.jboss.org/jbpm/v6.4/userguide/ch24.html#d0e29454 
+
 The following examples related to the LogCleanUpCommand.
 
 
