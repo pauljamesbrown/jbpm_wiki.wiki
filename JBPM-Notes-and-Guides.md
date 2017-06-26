@@ -119,7 +119,7 @@ Request Body (JSON):
         "scheduled-date" : 1498034435119,
         "request-data": {
 		"SingleRun": "false",
-             "NextRun": "1d",
+            "NextRun": "1d",
 		"ForDeployment" : "checklists:newProject:1.0-SNAPSHOT"
         }
     }
