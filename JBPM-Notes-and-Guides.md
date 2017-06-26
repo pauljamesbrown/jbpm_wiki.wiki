@@ -47,14 +47,14 @@ Detailed explanation of the BPM executor can be found here: https://docs.jboss.o
 The following examples related to the LogCleanUpCommand.
 
 **Example 1: - Create a job that executes once to remove all log entries for a particular process**
-`POST - http://localhost:8080/kie-server/services/rest/server/jobs`
+POST - http://localhost:8080/kie-server/services/rest/server/jobs
 
-`Headers:`
+Headers:
 `Accept : application/json`
 `Content-Type : application/json`
 `Authorisation : Basic <YOUR ENCODED PASSWORD>`
 
-`Request Body:`
+Request Body:
 `{`
 	`"job-command": "org.jbpm.executor.commands.LogCleanupCommand",`
 	`"scheduled-date" : 1498034435119,`
