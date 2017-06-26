@@ -1,0 +1,33 @@
+# Log Command CleanUp
+
+Production support procedures should be introduced to ensure the BPM environment remains healthy.
+ 
+The BPMS engine produces both runtime and audit information. Runtime data is managed and cleaned-up automatically by the engine when certain life cycle events occur such as:
+* process instance information will be removed upon process instance completion
+* work item information will be removed upon work item completion
+* task instance information (including content) will be removed upon completion of a process instance that given tasks belongs to.
+
+Session information clean up depends on the runtime strategy selected
+* singleton - won't be removed at all
+* per request will be removed as soon as given request ends
+* per process instance - will be removed when process instance mapped to given session completes (or aborts)
+* executor's request and error information is not removed
+
+However, by default audit information held in the following tables will not be cleaned-up automatically.
+* Process Instance Log
+* Node Instance Log
+* Variable Instance Log
+* Task Audit Log
+* TaskEventLog
+* Error Info Log
+* Request Info Log
+ 
+The BPMS product provides two solutions for handling this:
+* scheduled job running in background at defined intervals
+* manual clean up by taking advantage of the Kie-Server audit API.
+
+
+Useful Links:
+
+* http://mswiderski.blogspot.co.uk/2014/12/keep-your-jbpm-environment-healthy.html
+* https://github.com/kiegroup/jbpm/blob/master/jbpm-services/jbpm-executor/src/main/java/org/jbpm/executor/commands/LogCleanupCommand.java
