@@ -72,9 +72,9 @@ POST - http://localhost:8080/kie-server/services/rest/server/jobs
 
 Headers:
 
-`Accept : application/json`
-`Content-Type : application/json`
-`Authorisation : Basic <YOUR ENCODED PASSWORD>`
+    Accept : application/json
+    Content-Type : application/json
+    Authorisation : Basic <YOUR ENCODED PASSWORD>
 
 Request Body:
 
@@ -108,19 +108,19 @@ POST - http://localhost:8080/kie-server/services/rest/server/jobs
 
 Headers:
 
-`Accept : application/json`
-`Content-Type : application/json`
-`Authorisation : Basic <YOUR ENCODED PASSWORD>`
+    Accept : application/json
+    Content-Type : application/json
+    Authorisation : Basic <YOUR ENCODED PASSWORD>
 
 Request Body (JSON):
 
-   {
-    "job-command": "org.jbpm.executor.commands.LogCleanupCommand",
+    {
+        "job-command": "org.jbpm.executor.commands.LogCleanupCommand",
         "scheduled-date" : 1498034435119,
         "request-data": {
-        "SingleRun": "false",
-            "NextRun": "1d",
-            "ForDeployment" : "checklists:newProject:1.0-SNAPSHOT"
+		"SingleRun": "false",
+             "NextRun": "1d",
+		"ForDeployment" : "checklists:newProject:1.0-SNAPSHOT"
         }
     }
 
