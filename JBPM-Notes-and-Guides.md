@@ -62,7 +62,7 @@ The LogCleanUpCommand support the following list of config parameters:
 
 ***
 
-**Example 1: - Create a job that executes once to remove all log entries for a particular process**
+**Example 1: - Create a job that executes every day to remove all log entries for a particular process**
 
 POST - http://localhost:8080/kie-server/services/rest/server/jobs
 
@@ -85,8 +85,33 @@ Request Body:
 
 Result:
 
-This is create a Log Clean Up Job that will execute once and will delete all entries relating to the "checklists:newProject:1.0-SNAPSHOT" deployment. 
+The Log Clean Up Job will execute once and will delete all entries relating to the "checklists:newProject:1.0-SNAPSHOT" deployment. 
 
+**Example 2: - Create a job that executes once to remove all log entries for a particular process**
+
+POST - http://localhost:8080/kie-server/services/rest/server/jobs
+
+Headers:
+
+`Accept : application/json`
+`Content-Type : application/json`
+`Authorisation : Basic <YOUR ENCODED PASSWORD>`
+
+Request Body:
+
+`{`
+	`"job-command": "org.jbpm.executor.commands.LogCleanupCommand",`
+	`"scheduled-date" : 1498034435119,`
+	`"request-data": {`
+		`"SingleRun": "false",`
+                `"NextRun": "1d",`
+		`"ForDeployment" : "checklists:newProject:1.0-SNAPSHOT"`
+	`}`
+`}`
+
+Result:
+
+The Log Clean Up Job will execute everyday and will delete all entries relating to the "checklists:newProject:1.0-SNAPSHOT" deployment. 
 
 ***
 
